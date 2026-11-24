@@ -73,7 +73,7 @@ A. Clockwise · B. Counterclockwise · C. It does not turn · D. It depends on t
 
 A. 25 lb · B. 50 lb · C. 75 lb · D. 450 lb
 
-**Item 4.** A 200 lb load hangs from a single movable pulley. The rope runs from a fixed hook in the ceiling, down under the movable pulley, and back up to the worker's hands, so two rope segments hold up the pulley. The worker pulls straight up. How much force lifts the load?
+**Item 4.** A 200 lb load hangs from a single movable pulley. The rope runs from a fixed hook in the ceiling, down under the movable pulley, and back up to the worker's hands, so two rope segments hold up the pulley. The worker pulls straight up. Ignoring the weight of the pulley and friction, how hard must the worker pull to lift the load?
 
 A. 50 lb · B. 100 lb · C. 200 lb · D. 400 lb
 
@@ -131,7 +131,7 @@ A. Half as much · B. The same · C. Twice as much · D. Four times as much
 
 A. Truck R, because its load is lower · B. Both are equally likely, because the weight is the same · C. Truck S, because its center of gravity is higher · D. Neither, because hand trucks cannot tip
 
-**Item 12.** A threaded rod has 8 threads per inch. A nut on the rod is turned so that it moves along the rod. How many full turns move the nut 1/2 in?
+**Item 12.** A threaded rod has 8 threads per inch, with a standard single-start thread. A nut on the rod is turned so that it moves along the rod. How many full turns move the nut 1/2 in?
 
 A. 2 · B. 16 · C. 8 · D. 4
 
