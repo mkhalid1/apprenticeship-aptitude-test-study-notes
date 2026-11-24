@@ -9,8 +9,8 @@ Want to practise in your trade's format? The [PrepClubs apprenticeship tests pag
 ## Start here
 
 1. **Find your trade's test.** Look your trade up in [which trade uses which test](docs/which-trade-uses-which-test.md), and note which question types it has.
-2. **Find your weak areas.** Take the [15-minute diagnostic](docs/diagnostic.md). It has three items for each question type.
-3. **Fix the weakest area your test includes.** Open its guide below, learn the method, then do its 12 practice items.
+2. **Find your weak areas.** Take the [15-minute diagnostic](docs/diagnostic.md). It has two items for each question type.
+3. **Fix the weakest area your test includes.** Open its guide below, learn the method, then do its 5 practice items.
 4. **Follow a plan.** Use the [7-day plan](docs/study-plans.md#7-day-plan), or the [2-day plan](docs/study-plans.md#2-day-plan) if your test date is close.
 
 ## Quick facts
@@ -39,7 +39,7 @@ Sources: [electrical training ALLIANCE](https://www.electricaltrainingalliance.o
 | Mechanical reasoning | Predict how gears, levers, pulleys and hydraulics behave | EIAT, Local 597 battery, Ramsay MAT, EEI CAST | [Mechanical](docs/sections/mechanical-reasoning.md) |
 | Spatial reasoning | Fold, rotate and unfold shapes in your head | Local 597 battery, Denver electrical battery | [Spatial](docs/sections/spatial-reasoning.md) |
 
-Every guide has the same parts: what it measures, which tests include it, how the questions look, a step-by-step method, the traps that cost points, timing advice, 12 original practice items with explanations, and a score table.
+Every guide has the same parts: what it measures, which tests include it, how the questions look, a step-by-step method, the traps that cost points, timing advice, 5 original practice items with explanations (4 in reading comprehension), and a score table.
 
 ## Contents
 
@@ -187,7 +187,7 @@ Every guide has the same parts: what it measures, which tests include it, how th
 
 ## About the practice items
 
-All 75 practice items (60 in the section guides and 15 in the diagnostic) are original, written for these notes. None are taken from any union's test, publisher's materials or prep site. Reading passages describe made-up procedures for practice, not real rules. Items follow the published formats of trade tests so that the methods transfer.
+All 34 practice items (24 in the section guides and 10 in the diagnostic) are original, written for these notes. None are taken from any union's test, publisher's materials or prep site. Reading passages describe made-up procedures for practice, not real rules. Items follow the published formats of trade tests so that the methods transfer.
 
 ## Contributing
 

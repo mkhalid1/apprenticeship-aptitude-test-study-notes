@@ -56,104 +56,54 @@ Most programs do not publish per-question timing for this section. As study guid
 
 ## Practice items
 
-These 12 items are original, written for these notes. They are not taken from any union, publisher or prep site. Work them without a calculator.
+These 5 items are original, written for these notes. They are not taken from any union, publisher or prep site. Work them without a calculator.
 
 **Item 1.** A carpenter cuts three pieces from a board 15 in long: 2 3/8 in, 4 1/2 in and 5 3/4 in. Ignoring the width of the saw cut, how much of the board is left?
 
 A. 2 1/8 in · B. 2 3/8 in · C. 2 5/8 in · D. 3 3/8 in
 
-**Item 2.** A sheet metal duct run measures 7 ft 9 in. How long is it in inches?
-
-A. 79 in · B. 84 in · C. 93 in · D. 97 in
-
-**Item 3.** On a tape measure, a mark sits three sixteenths of an inch past 5 1/2 in. What is the reading?
-
-A. 5 3/16 in · B. 5 5/8 in · C. 5 11/16 in · D. 5 13/16 in
-
-**Item 4.** A floor measures 12 ft by 15 ft. Each plywood sheet covers 32 square feet. Ignoring waste, what is the smallest number of whole sheets that will cover the floor?
+**Item 2.** A floor measures 12 ft by 15 ft. Each plywood sheet covers 32 square feet. Ignoring waste, what is the smallest number of whole sheets that will cover the floor?
 
 A. 5 · B. 6 · C. 7 · D. 8
 
-<details>
-<summary>Answers and explanations, items 1 to 4</summary>
-
-**Item 1: B, 2 3/8 in.** In sixteenths: 2 3/8 is 2 6/16, 4 1/2 is 4 8/16 and 5 3/4 is 5 12/16. The total is 11 26/16, which is 12 10/16, or 12 5/8 in. 15 minus 12 5/8 is 2 3/8 in. *Check:* add it back. 12 5/8 + 2 3/8 = 15 exactly. *Why not C:* 2 5/8 is what you get if 26/16 is miscounted as 1 6/16, a common slip when carrying sixteenths.
-
-**Item 2: C, 93 in.** 7 ft is 7 × 12 = 84 in. Add 9 in to get 93 in. *Why not A:* 79 treats the 7 and the 9 as if they were written side by side, which is the commonest slip.
-
-**Item 3: C, 5 11/16 in.** 1/2 in is 8/16. Three sixteenths more is 11/16, so the reading is 5 11/16 in. *Why not A:* 5 3/16 forgets the half inch that the mark is past.
-
-**Item 4: B, 6.** The floor is 12 × 15 = 180 square feet. 180 ÷ 32 = 5.625, so 5 sheets leave part of the floor bare and you need 6. *Why not A:* rounding down leaves a gap.
-
-</details>
-
-**Item 5.** A concrete footing is 27 ft long, 2 ft wide and 1 ft deep. How many cubic yards of concrete does it hold? (27 cubic feet = 1 cubic yard.)
+**Item 3.** A concrete footing is 27 ft long, 2 ft wide and 1 ft deep. How many cubic yards of concrete does it hold? (27 cubic feet = 1 cubic yard.)
 
 A. 1 · B. 2 · C. 3 · D. 54
 
-**Item 6.** An elevator crew has installed 45 of the 60 rail brackets on a job. What percentage of the brackets is installed?
+**Item 4.** An elevator crew has installed 45 of the 60 rail brackets on a job. What percentage of the brackets is installed?
 
 A. 45% · B. 60% · C. 75% · D. 80%
 
-**Item 7.** A mortar mix uses 1 part cement to 3 parts sand by volume. A mason uses 12 buckets of sand. How many buckets of cement does the mix need?
-
-A. 4 · B. 3 · C. 9 · D. 36
-
-**Item 8.** A drawing calls for a 0.625 in hole. Which drill size is the same?
-
-A. 3/8 in · B. 1/2 in · C. 3/4 in · D. 5/8 in
-
-<details>
-<summary>Answers and explanations, items 5 to 8</summary>
-
-**Item 5: B, 2.** The volume is 27 × 2 × 1 = 54 cubic feet. 54 ÷ 27 = 2 cubic yards. *Why not D:* 54 is the answer in cubic feet. The question asked for cubic yards.
-
-**Item 6: C, 75%.** 45 ÷ 60 = 3/4 = 75%. *Why not A:* 45 is the count, not the percentage.
-
-**Item 7: A, 4.** The ratio is 1 cement to 3 sand. 12 buckets of sand is 3 lots of 4, so the cement is 4 buckets. *Why not D:* 36 multiplies by 3 instead of dividing.
-
-**Item 8: D, 5/8 in.** 5 ÷ 8 = 0.625. For reference, 3/8 = 0.375, 1/2 = 0.5 and 3/4 = 0.75. *Why not A:* 3/8 shares the "5" at the end (0.375) but is a much smaller hole.
-
-</details>
-
-**Item 9.** Wall studs are placed 16 in apart, center to center, along a wall 12 ft long. There is one stud at each end of the wall. How many studs are there?
+**Item 5.** Wall studs are placed 16 in apart, center to center, along a wall 12 ft long. There is one stud at each end of the wall. How many studs are there?
 
 A. 10 · B. 9 · C. 11 · D. 12
 
-**Item 10.** A steel beam weighs 22 lb per foot. How much does a 15 ft length of the beam weigh?
-
-A. 220 lb · B. 300 lb · C. 370 lb · D. 330 lb
-
-**Item 11.** A rectangular sheet metal panel is 30 in by 18 in. Trim will run around all four edges. How many feet of trim are needed?
-
-A. 8 ft · B. 6 1/2 ft · C. 4 ft · D. 9 1/2 ft
-
-**Item 12.** A hoist lifts a load at 2.5 ft per second. How many seconds does it take to lift the load 60 ft?
-
-A. 12 · B. 20 · C. 150 · D. 24
-
 <details>
-<summary>Answers and explanations, items 9 to 12</summary>
+<summary>Answers and explanations, items 1 to 5</summary>
 
-**Item 9: A, 10.** 12 ft is 144 in. 144 ÷ 16 = 9 spaces. With a stud at both ends there is one more stud than spaces, so 10. *Why not B:* 9 counts the spaces, the fencepost error.
+**Item 1: B, 2 3/8 in.** In sixteenths: 2 3/8 is 2 6/16, 4 1/2 is 4 8/16 and 5 3/4 is 5 12/16. The total is 11 26/16, which is 12 10/16, or 12 5/8 in. 15 minus 12 5/8 is 2 3/8 in. *Check:* add it back. 12 5/8 + 2 3/8 = 15 exactly. *Why not C:* 2 5/8 is what you get if 26/16 is miscounted as 1 6/16, a common slip when carrying sixteenths.
 
-**Item 10: D, 330 lb.** 22 × 15 = 22 × 10 + 22 × 5 = 220 + 110 = 330 lb. *Why not A:* 220 is only the first 10 feet.
+**Item 2: B, 6.** The floor is 12 × 15 = 180 square feet. 180 ÷ 32 = 5.625, so 5 sheets leave part of the floor bare and you need 6. *Why not A:* rounding down leaves a gap.
 
-**Item 11: A, 8 ft.** The perimeter is 30 + 18 + 30 + 18 = 96 in. 96 ÷ 12 = 8 ft. *Why not C:* 4 ft is 48 in, which covers only one long and one short edge.
+**Item 3: B, 2.** The volume is 27 × 2 × 1 = 54 cubic feet. 54 ÷ 27 = 2 cubic yards. *Why not D:* 54 is the answer in cubic feet. The question asked for cubic yards.
 
-**Item 12: D, 24.** 60 ÷ 2.5 = 600 ÷ 25 = 24 seconds. *Why not C:* 150 multiplies 60 by 2.5 instead of dividing.
+**Item 4: C, 75%.** 45 ÷ 60 = 3/4 = 75%. *Why not A:* 45 is the count, not the percentage.
+
+**Item 5: A, 10.** 12 ft is 144 in. 144 ÷ 16 = 9 spaces. With a stud at both ends there is one more stud than spaces, so 10. *Why not B:* 9 counts the spaces, the fencepost error.
 
 </details>
 
+Want more? The [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests) lists a free timed practice test for each trade that has one, every answer explained.
+
 ## Score yourself
 
-| Item | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Answer | B | C | C | B | B | C | A | D | A | D | A | D |
+| Item | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Answer | B | B | B | C | A |
 
-- **11 to 12:** solid. Keep a short warm-up set for test week and spend your time on weaker sections.
-- **8 to 10:** look at your misses. If they are unit slips, use step 1 of the method on every question for a week.
-- **7 or fewer:** rebuild fractions first. Practise adding and subtracting sixteenths until it is automatic, then redo these items.
+- **5 of 5:** solid. Keep a short warm-up set for test week and spend your time on weaker sections.
+- **3 to 4:** look at your misses. If they are unit slips, use step 1 of the method on every question for a week.
+- **2 or fewer:** rebuild fractions first. Practise adding and subtracting sixteenths until it is automatic, then redo these items.
 
 ## Next step
 

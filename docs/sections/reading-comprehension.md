@@ -56,7 +56,7 @@ Passages take the time, not questions. As study guidance, give a passage of abou
 
 ## Practice items
 
-These 12 items are original, written for these notes. They are not taken from any union, publisher or prep site. The passages describe made-up procedures for practice. Answer from the passage, not from your own experience of the trade.
+These 4 items are original, written for these notes. They are not taken from any union, publisher or prep site. The passage describes a made-up procedure for practice. Answer from the passage, not from your own experience of the trade.
 
 ### Passage 1
 
@@ -91,75 +91,17 @@ A. Every company requires a second worker at the landing. · B. The mechanic ope
 
 </details>
 
-### Passage 2
-
-> Mortar gains strength through a chemical reaction between cement and water. In cold weather this reaction slows down, and if the water in fresh mortar freezes, it expands and can break the bond between the mortar and the brick. For this reason, many masonry specifications limit bricklaying when the air temperature is below 40°F unless the work is protected. Common steps include heating the sand and water before mixing, keeping materials covered, and protecting newly built walls with insulated blankets for at least the first 24 hours. Adding antifreeze to mortar is generally not allowed, because the chemicals that lower the freezing point can weaken the mortar or stain the wall. Accelerators, which speed up the reaction instead, are sometimes permitted, but only the types the specification approves. A wall damaged by freezing may look sound on the surface, so the only safe course is to take it down and rebuild it.
-
-**Item 5.** What is the main idea of the passage?
-
-A. Mortar should never be used in winter. · B. Freezing can damage fresh mortar, so cold-weather work needs special protection. · C. Accelerators are better than heating the sand and water. · D. Bricks become stronger in cold weather.
-
-**Item 6.** According to the passage, why is antifreeze generally not allowed in mortar?
-
-A. It is too expensive to buy in large amounts. · B. It makes the mortar set too quickly. · C. It can weaken the mortar or stain the wall. · D. It only works above 40°F.
-
-**Item 7.** According to the passage, how does an accelerator work?
-
-A. It lowers the freezing point of the water. · B. It insulates the wall like a blanket. · C. It heats the sand before mixing. · D. It speeds up the reaction between cement and water.
-
-**Item 8.** A mason finds that part of a wall built yesterday was damaged by frost, although it looks fine. Based on the passage, what should be done?
-
-A. Cover it with a blanket for another 24 hours. · B. Add an approved accelerator to the joints. · C. Take that part down and rebuild it. · D. Leave it, because it looks sound on the surface.
-
-<details>
-<summary>Answers and explanations, items 5 to 8</summary>
-
-**Item 5: B.** The whole passage is about why freezing harms fresh mortar and what is done to prevent it. *Why not A:* the passage describes how to work in cold weather, not a ban on it.
-
-**Item 6: C.** "The chemicals that lower the freezing point can weaken the mortar or stain the wall." *Why not B:* setting quickly is what an accelerator does, and the passage does not say antifreeze does it.
-
-**Item 7: D.** Accelerators "speed up the reaction instead". *Why not A:* lowering the freezing point is what antifreeze does. The word "instead" marks the difference.
-
-**Item 8: C.** "A wall damaged by freezing may look sound on the surface, so the only safe course is to take it down and rebuild it." *Why not A:* blankets protect new work from freezing. They do not repair damage that has already happened.
-
-</details>
-
-### Passage 3: fill in the blanks
-
-Choose the word that best fills each numbered gap.
-
-> Before each shift, a competent person must ___(9)___ the scaffold for damage. Any plank that is cracked or split must be ___(10)___ before anyone works on that platform. Guardrails are needed because a ___(11)___ from even a low platform can cause a serious injury. Workers must never ___(12)___ the rated load of the scaffold by piling heavy materials in one spot.
-
-**Item 9.** A. inspect · B. ignore · C. paint · D. lengthen
-
-**Item 10.** A. replaced · B. polished · C. stacked · D. hidden
-
-**Item 11.** A. delay · B. shadow · C. permit · D. fall
-
-**Item 12.** A. post · B. record · C. reduce · D. exceed
-
-<details>
-<summary>Answers and explanations, items 9 to 12</summary>
-
-**Item 9: A, inspect.** The sentence ends "for damage", and you check something for damage. *Why not B:* ignoring a scaffold "for damage" makes no sense.
-
-**Item 10: A, replaced.** A cracked plank has to be dealt with "before anyone works on that platform". Replacing it is the only choice that makes the platform safe.
-
-**Item 11: D, fall.** Guardrails prevent falls, and the sentence is about injury from "a low platform".
-
-**Item 12: D, exceed.** Piling heavy materials in one spot can put more weight on the scaffold than it is rated for, which is exceeding the rated load. *Why not C:* piling materials on cannot reduce the load.
-
-</details>
+Want more? The [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests) lists a free timed practice test for each trade that has one, every answer explained.
 
 ## Score yourself
 
-| Item | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Answer | A | B | B | C | B | C | D | C | A | A | D | D |
+| Item | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| Answer | A | B | B | C |
 
-- **11 to 12:** reading is a strength. Keep it sharp with one timed passage a day in test week.
-- **8 to 10:** check your misses. Most come from answers that are too strong (items 4 and 5) or from a step in the wrong order (item 2).
-- **7 or fewer:** slow down and use step 3 of the method on every question: point to the sentence that proves your answer.
+- **4 of 4:** reading is a strength. Keep it sharp with one timed passage a day in test week.
+- **3 of 4:** check your misses. Most come from answers that are too strong (item 4) or from a step in the wrong order (item 2).
+- **2 or fewer:** slow down and use step 3 of the method on every question: point to the sentence that proves your answer.
 
 ## Next step
 

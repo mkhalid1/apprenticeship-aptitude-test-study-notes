@@ -9,8 +9,8 @@ Two plans: one for a week, one for when your test date is close. Both start with
 | Day | Focus | What to do |
 |---|---|---|
 | 1 | Baseline | Find your trade in the [trade table](which-trade-uses-which-test.md) and note which sections your test has. Take the [diagnostic](diagnostic.md). Mark your two weakest parts that are on your test. |
-| 2 | Arithmetic and measurement | Read the [arithmetic guide](sections/arithmetic-and-measurement.md) and do all 12 items. Drill fractions in sixteenths for 15 minutes. |
-| 3 | Algebra | Read the [algebra guide](sections/algebra.md) and do all 12 items. Electrical applicants: also start the [IBEW study notes](https://github.com/mkhalid1/ibew-aptitude-test-study-notes). |
+| 2 | Arithmetic and measurement | Read the [arithmetic guide](sections/arithmetic-and-measurement.md) and do all 5 items. Drill fractions in sixteenths for 15 minutes. |
+| 3 | Algebra | Read the [algebra guide](sections/algebra.md) and do all 5 items. Electrical applicants: also start the [IBEW study notes](https://github.com/mkhalid1/ibew-aptitude-test-study-notes). |
 | 4 | Reading, plus mechanical or spatial if your test has them | Read the [reading guide](sections/reading-comprehension.md) and do its items. If your test has a mechanical or spatial part, do the [mechanical](sections/mechanical-reasoning.md) or [spatial](sections/spatial-reasoning.md) guide as well. |
 | 5 | First timed run | Take a full timed practice test for your trade, from the [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests). Score each section separately. |
 | 6 | Fix the weakest section | Go back to that section's traps list. Redo its items without looking at the answers. Do at least 20 fresh items of that type. |
