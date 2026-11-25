@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../../README.md#contents) · Previous: [15-minute diagnostic](../diagnostic.md) · Next: [Algebra](algebra.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../../README.md#contents) · Previous: [15-minute diagnostic](../diagnostic.md) · Next: [Algebra](algebra.md)
+<!-- /nav:top -->
 
 # Arithmetic and measurement
 
@@ -111,4 +113,6 @@ Trade math feels different against the clock. Find the free practice test for yo
 
 ---
 
-<!-- nav:bottom -->← Previous: [15-minute diagnostic](../diagnostic.md) | Next: [Algebra](algebra.md) → | [Back to contents](../../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [15-minute diagnostic](../diagnostic.md) | Next: [Algebra](algebra.md) → | [Back to contents](../../README.md#contents)
+<!-- /nav:bottom -->

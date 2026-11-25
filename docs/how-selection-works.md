@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../README.md#contents) · Previous: [Which trade uses which test](which-trade-uses-which-test.md) · Next: [15-minute diagnostic](diagnostic.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../README.md#contents) · Previous: [Which trade uses which test](which-trade-uses-which-test.md) · Next: [15-minute diagnostic](diagnostic.md)
+<!-- /nav:top -->
 
 # How union apprenticeship selection works
 
@@ -51,4 +53,6 @@ Take a timed practice run for your trade before your test date. The [PrepClubs a
 
 ---
 
-<!-- nav:bottom -->← Previous: [Which trade uses which test](which-trade-uses-which-test.md) | Next: [15-minute diagnostic](diagnostic.md) → | [Back to contents](../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [Which trade uses which test](which-trade-uses-which-test.md) | Next: [15-minute diagnostic](diagnostic.md) → | [Back to contents](../README.md#contents)
+<!-- /nav:bottom -->

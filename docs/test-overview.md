@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../README.md#contents) · Next: [Which trade uses which test](which-trade-uses-which-test.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../README.md#contents) · Next: [Which trade uses which test](which-trade-uses-which-test.md)
+<!-- /nav:top -->
 
 # Apprenticeship aptitude tests explained
 
@@ -50,4 +52,6 @@ The question types here are the building blocks. When you know which test your p
 
 ---
 
-<!-- nav:bottom -->Next: [Which trade uses which test](which-trade-uses-which-test.md) → | [Back to contents](../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+Next: [Which trade uses which test](which-trade-uses-which-test.md) → | [Back to contents](../README.md#contents)
+<!-- /nav:bottom -->

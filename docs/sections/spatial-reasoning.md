@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../../README.md#contents) · Previous: [Mechanical reasoning](mechanical-reasoning.md) · Next: [How scoring works](../scoring.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../../README.md#contents) · Previous: [Mechanical reasoning](mechanical-reasoning.md) · Next: [How scoring works](../scoring.md)
+<!-- /nav:top -->
 
 # Spatial reasoning
 
@@ -108,4 +110,6 @@ Spatial items on real tests are pictures. Practise in that format with the free 
 
 ---
 
-<!-- nav:bottom -->← Previous: [Mechanical reasoning](mechanical-reasoning.md) | Next: [How scoring works](../scoring.md) → | [Back to contents](../../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [Mechanical reasoning](mechanical-reasoning.md) | Next: [How scoring works](../scoring.md) → | [Back to contents](../../README.md#contents)
+<!-- /nav:bottom -->

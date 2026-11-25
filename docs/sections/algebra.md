@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../../README.md#contents) · Previous: [Arithmetic and measurement](arithmetic-and-measurement.md) · Next: [Reading comprehension](reading-comprehension.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../../README.md#contents) · Previous: [Arithmetic and measurement](arithmetic-and-measurement.md) · Next: [Reading comprehension](reading-comprehension.md)
+<!-- /nav:top -->
 
 # Algebra
 
@@ -107,4 +109,6 @@ Put these skills under time pressure with the free practice test for your trade,
 
 ---
 
-<!-- nav:bottom -->← Previous: [Arithmetic and measurement](arithmetic-and-measurement.md) | Next: [Reading comprehension](reading-comprehension.md) → | [Back to contents](../../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [Arithmetic and measurement](arithmetic-and-measurement.md) | Next: [Reading comprehension](reading-comprehension.md) → | [Back to contents](../../README.md#contents)
+<!-- /nav:bottom -->

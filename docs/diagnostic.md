@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../README.md#contents) · Previous: [How union apprenticeship selection works](how-selection-works.md) · Next: [Arithmetic and measurement](sections/arithmetic-and-measurement.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../README.md#contents) · Previous: [How union apprenticeship selection works](how-selection-works.md) · Next: [Arithmetic and measurement](sections/arithmetic-and-measurement.md)
+<!-- /nav:top -->
 
 # 15-minute diagnostic
 
@@ -107,4 +109,6 @@ Start with the weakest part that your trade's test actually includes. Check that
 
 ---
 
-<!-- nav:bottom -->← Previous: [How union apprenticeship selection works](how-selection-works.md) | Next: [Arithmetic and measurement](sections/arithmetic-and-measurement.md) → | [Back to contents](../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [How union apprenticeship selection works](how-selection-works.md) | Next: [Arithmetic and measurement](sections/arithmetic-and-measurement.md) → | [Back to contents](../README.md#contents)
+<!-- /nav:bottom -->

@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../README.md#contents) · Previous: [Apprenticeship aptitude tests explained](test-overview.md) · Next: [How union apprenticeship selection works](how-selection-works.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../README.md#contents) · Previous: [Apprenticeship aptitude tests explained](test-overview.md) · Next: [How union apprenticeship selection works](how-selection-works.md)
+<!-- /nav:top -->
 
 # Which trade uses which test
 
@@ -60,4 +62,6 @@ When you know your test, the [PrepClubs apprenticeship tests page](https://prepc
 
 ---
 
-<!-- nav:bottom -->← Previous: [Apprenticeship aptitude tests explained](test-overview.md) | Next: [How union apprenticeship selection works](how-selection-works.md) → | [Back to contents](../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [Apprenticeship aptitude tests explained](test-overview.md) | Next: [How union apprenticeship selection works](how-selection-works.md) → | [Back to contents](../README.md#contents)
+<!-- /nav:bottom -->

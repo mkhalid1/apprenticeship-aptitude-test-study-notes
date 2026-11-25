@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../../README.md#contents) · Previous: [Algebra](algebra.md) · Next: [Mechanical reasoning](mechanical-reasoning.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../../README.md#contents) · Previous: [Algebra](algebra.md) · Next: [Mechanical reasoning](mechanical-reasoning.md)
+<!-- /nav:top -->
 
 # Reading comprehension
 
@@ -109,4 +111,6 @@ Reading under time pressure is a different skill from reading at a desk. Try a t
 
 ---
 
-<!-- nav:bottom -->← Previous: [Algebra](algebra.md) | Next: [Mechanical reasoning](mechanical-reasoning.md) → | [Back to contents](../../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [Algebra](algebra.md) | Next: [Mechanical reasoning](mechanical-reasoning.md) → | [Back to contents](../../README.md#contents)
+<!-- /nav:bottom -->

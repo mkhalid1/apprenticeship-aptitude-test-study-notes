@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../../README.md#contents) · Previous: [Reading comprehension](reading-comprehension.md) · Next: [Spatial reasoning](spatial-reasoning.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../../README.md#contents) · Previous: [Reading comprehension](reading-comprehension.md) · Next: [Spatial reasoning](spatial-reasoning.md)
+<!-- /nav:top -->
 
 # Mechanical reasoning
 
@@ -114,4 +116,6 @@ Real mechanical items are pictures and they come fast. Try picture-based practic
 
 ---
 
-<!-- nav:bottom -->← Previous: [Reading comprehension](reading-comprehension.md) | Next: [Spatial reasoning](spatial-reasoning.md) → | [Back to contents](../../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [Reading comprehension](reading-comprehension.md) | Next: [Spatial reasoning](spatial-reasoning.md) → | [Back to contents](../../README.md#contents)
+<!-- /nav:bottom -->

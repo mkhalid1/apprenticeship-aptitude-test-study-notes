@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../README.md#contents) · Previous: [Spatial reasoning](sections/spatial-reasoning.md) · Next: [Study plans: 7 days and 2 days](study-plans.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../README.md#contents) · Previous: [Spatial reasoning](sections/spatial-reasoning.md) · Next: [Study plans: 7 days and 2 days](study-plans.md)
+<!-- /nav:top -->
 
 # How apprenticeship test scoring works
 
@@ -61,4 +63,6 @@ Every program rule above links to the program's or state agency's own page. All 
 
 ---
 
-<!-- nav:bottom -->← Previous: [Spatial reasoning](sections/spatial-reasoning.md) | Next: [Study plans: 7 days and 2 days](study-plans.md) → | [Back to contents](../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [Spatial reasoning](sections/spatial-reasoning.md) | Next: [Study plans: 7 days and 2 days](study-plans.md) → | [Back to contents](../README.md#contents)
+<!-- /nav:bottom -->
