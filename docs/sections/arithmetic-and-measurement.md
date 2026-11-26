@@ -95,7 +95,7 @@ A. 10 · B. 9 · C. 11 · D. 12
 
 </details>
 
-Want more? The [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests) lists a free timed practice test for each trade that has one, every answer explained.
+Want more? The [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=jbqczf&utm_content=apprenticeship-aptitude-tests) lists a free timed practice test for each trade that has one, every answer explained.
 
 ## Score yourself
 
@@ -109,7 +109,7 @@ Want more? The [PrepClubs apprenticeship tests page](https://prepclubs.com/appre
 
 ## Next step
 
-Trade math feels different against the clock. Find the free practice test for your trade on the [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests), then come back to the traps list for the items you missed.
+Trade math feels different against the clock. Find the free practice test for your trade on the [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=jbqczf&utm_content=apprenticeship-aptitude-tests), then come back to the traps list for the items you missed.
 
 ---
 

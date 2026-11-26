@@ -91,7 +91,7 @@ A. x > -4 · B. x > 4 · C. x < -4 · D. x < 4
 
 </details>
 
-Want more? The [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests) lists a free timed practice test for each trade that has one, every answer explained.
+Want more? The [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=jbqczf&utm_content=apprenticeship-aptitude-tests) lists a free timed practice test for each trade that has one, every answer explained.
 
 ## Score yourself
 
@@ -105,7 +105,7 @@ Want more? The [PrepClubs apprenticeship tests page](https://prepclubs.com/appre
 
 ## Next step
 
-Put these skills under time pressure with the free practice test for your trade, listed on the [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests).
+Put these skills under time pressure with the free practice test for your trade, listed on the [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=jbqczf&utm_content=apprenticeship-aptitude-tests).
 
 ---
 

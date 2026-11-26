@@ -98,7 +98,7 @@ A. Turns clockwise at 50 rpm · B. Turns clockwise at 200 rpm · C. Turns counte
 
 </details>
 
-Want more? The [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests) lists a free timed practice test for each trade that has one, every answer explained.
+Want more? The [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=jbqczf&utm_content=apprenticeship-aptitude-tests) lists a free timed practice test for each trade that has one, every answer explained.
 
 ## Score yourself
 
@@ -112,7 +112,7 @@ Want more? The [PrepClubs apprenticeship tests page](https://prepclubs.com/appre
 
 ## Next step
 
-Real mechanical items are pictures and they come fast. Try picture-based practice with the [free Ramsay mechanical practice test](https://prepclubs.com/free-practice-tests/ramsay-mechanical?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests) or the [free Bennett mechanical practice test](https://prepclubs.com/free-practice-tests/bennett-mechanical?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests) on PrepClubs.
+Real mechanical items are pictures and they come fast. Try picture-based practice with the [free Ramsay mechanical practice test](https://prepclubs.com/free-practice-tests/ramsay-mechanical?utm_source=github&utm_medium=referral&utm_campaign=jbqczf&utm_content=apprenticeship-aptitude-tests) or the [free Bennett mechanical practice test](https://prepclubs.com/free-practice-tests/bennett-mechanical?utm_source=github&utm_medium=referral&utm_campaign=jbqczf&utm_content=apprenticeship-aptitude-tests) on PrepClubs.
 
 ---
 

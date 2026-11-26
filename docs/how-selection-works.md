@@ -49,7 +49,7 @@ If you have a disability or learning difference that affects testing, ask before
 
 ## Practise before you apply
 
-Take a timed practice run for your trade before your test date. The [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests) lists the free practice tests by trade.
+Take a timed practice run for your trade before your test date. The [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=jbqczf&utm_content=apprenticeship-aptitude-tests) lists the free practice tests by trade.
 
 ---
 

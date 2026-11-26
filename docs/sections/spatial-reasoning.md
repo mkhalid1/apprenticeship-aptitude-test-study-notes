@@ -92,7 +92,7 @@ A. Four squares in a row, with one more square above the second square and one b
 
 </details>
 
-Want more? The [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests) lists a free timed practice test for each trade that has one, every answer explained.
+Want more? The [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=jbqczf&utm_content=apprenticeship-aptitude-tests) lists a free timed practice test for each trade that has one, every answer explained.
 
 ## Score yourself
 
@@ -106,7 +106,7 @@ Want more? The [PrepClubs apprenticeship tests page](https://prepclubs.com/appre
 
 ## Next step
 
-Spatial items on real tests are pictures. Practise in that format with the free practice test for your trade, listed on the [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests).
+Spatial items on real tests are pictures. Practise in that format with the free practice test for your trade, listed on the [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=jbqczf&utm_content=apprenticeship-aptitude-tests).
 
 ---
 

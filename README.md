@@ -4,7 +4,7 @@ A free study guide for the aptitude tests that union and employer apprenticeship
 
 Applying to an electrical or a plumbing and pipefitting program? Each has its own full guide: **[IBEW Aptitude Test Study Notes](https://github.com/mkhalid1/ibew-aptitude-test-study-notes)** and **[Pipe Trades Aptitude Test Study Notes](https://github.com/mkhalid1/pipe-trades-aptitude-test-study-notes)**.
 
-Want to practise in your trade's format? The [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests) lists a free timed practice test for each trade that has one. Or start with the shorter [15-minute diagnostic](docs/diagnostic.md) in this repo.
+Want to practise in your trade's format? The [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=jbqczf&utm_content=apprenticeship-aptitude-tests) lists a free timed practice test for each trade that has one. Or start with the shorter [15-minute diagnostic](docs/diagnostic.md) in this repo.
 
 ## Start here
 

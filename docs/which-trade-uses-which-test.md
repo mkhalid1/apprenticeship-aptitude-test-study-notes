@@ -31,23 +31,23 @@ Not every program tests at all. Minnesota's state listings show some non-union p
 
 ## If you are applying to an electrical program
 
-The electrical test has its own repo with a page for every question type, original practice items and a full plan: **[IBEW Aptitude Test Study Notes](https://github.com/mkhalid1/ibew-aptitude-test-study-notes)**. You can also try the [free IBEW and NJATC practice test on PrepClubs](https://prepclubs.com/free-practice-tests/njatc-aptitude-test?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests).
+The electrical test has its own repo with a page for every question type, original practice items and a full plan: **[IBEW Aptitude Test Study Notes](https://github.com/mkhalid1/ibew-aptitude-test-study-notes)**. You can also try the [free IBEW and NJATC practice test on PrepClubs](https://prepclubs.com/free-practice-tests/njatc-aptitude-test?utm_source=github&utm_medium=referral&utm_campaign=jbqczf&utm_content=apprenticeship-aptitude-tests).
 
 In this repo, the [algebra](sections/algebra.md) and [reading comprehension](sections/reading-comprehension.md) pages are the closest match.
 
 ## If you are applying to a plumbing or pipefitting program
 
-Because each UA local picks its own test, the pipe trades repo starts by helping you find out which one yours uses, then covers each common format: **[Pipe Trades Aptitude Test Study Notes](https://github.com/mkhalid1/pipe-trades-aptitude-test-study-notes)**. There is also a [free pipe trades practice test on PrepClubs](https://prepclubs.com/free-practice-tests/pipefitter-aptitude?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests).
+Because each UA local picks its own test, the pipe trades repo starts by helping you find out which one yours uses, then covers each common format: **[Pipe Trades Aptitude Test Study Notes](https://github.com/mkhalid1/pipe-trades-aptitude-test-study-notes)**. There is also a [free pipe trades practice test on PrepClubs](https://prepclubs.com/free-practice-tests/pipefitter-aptitude?utm_source=github&utm_medium=referral&utm_campaign=jbqczf&utm_content=apprenticeship-aptitude-tests).
 
 ## If you are applying to an elevator program
 
-Study the [mechanical reasoning](sections/mechanical-reasoning.md), [reading comprehension](sections/reading-comprehension.md) (including the fill-in-the-blank format) and [arithmetic](sections/arithmetic-and-measurement.md) pages, then try the [free EIAT practice test on PrepClubs](https://prepclubs.com/free-practice-tests/eiat?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests). NEIEP's FAQ says correct answers on the separate tool assessment count toward your interview score, so it is worth learning the names and uses of common hand tools too.
+Study the [mechanical reasoning](sections/mechanical-reasoning.md), [reading comprehension](sections/reading-comprehension.md) (including the fill-in-the-blank format) and [arithmetic](sections/arithmetic-and-measurement.md) pages, then try the [free EIAT practice test on PrepClubs](https://prepclubs.com/free-practice-tests/eiat?utm_source=github&utm_medium=referral&utm_campaign=jbqczf&utm_content=apprenticeship-aptitude-tests). NEIEP's FAQ says correct answers on the separate tool assessment count toward your interview score, so it is worth learning the names and uses of common hand tools too.
 
 ## If your local names a specific published test
 
-- **Criteria's CCAT** (for example, Sheet Metal Local 83): try the [free CCAT practice test](https://prepclubs.com/free-practice-tests/ccat?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests).
-- **A Bennett mechanical section** (for example, Local 597's battery): try the [free Bennett mechanical practice test](https://prepclubs.com/free-practice-tests/bennett-mechanical?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests).
-- **A Ramsay mechanical or maintenance test** (common for employer-run maintenance apprenticeships): try the [free Ramsay mechanical](https://prepclubs.com/free-practice-tests/ramsay-mechanical?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests) or [Ramsay maintenance](https://prepclubs.com/free-practice-tests/ramsay-maintenance?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests) practice tests.
+- **Criteria's CCAT** (for example, Sheet Metal Local 83): try the [free CCAT practice test](https://prepclubs.com/free-practice-tests/ccat?utm_source=github&utm_medium=referral&utm_campaign=jbqczf&utm_content=apprenticeship-aptitude-tests).
+- **A Bennett mechanical section** (for example, Local 597's battery): try the [free Bennett mechanical practice test](https://prepclubs.com/free-practice-tests/bennett-mechanical?utm_source=github&utm_medium=referral&utm_campaign=jbqczf&utm_content=apprenticeship-aptitude-tests).
+- **A Ramsay mechanical or maintenance test** (common for employer-run maintenance apprenticeships): try the [free Ramsay mechanical](https://prepclubs.com/free-practice-tests/ramsay-mechanical?utm_source=github&utm_medium=referral&utm_campaign=jbqczf&utm_content=apprenticeship-aptitude-tests) or [Ramsay maintenance](https://prepclubs.com/free-practice-tests/ramsay-maintenance?utm_source=github&utm_medium=referral&utm_campaign=jbqczf&utm_content=apprenticeship-aptitude-tests) practice tests.
 
 ## How to find out what your local uses
 
@@ -58,7 +58,7 @@ Study the [mechanical reasoning](sections/mechanical-reasoning.md), [reading com
 
 ## Practise for your trade
 
-When you know your test, the [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests) lists a free practice test for each trade that has one.
+When you know your test, the [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=jbqczf&utm_content=apprenticeship-aptitude-tests) lists a free practice test for each trade that has one.
 
 ---
 

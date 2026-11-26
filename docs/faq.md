@@ -66,7 +66,7 @@ Both exist. NEIEP gives the EIAT on paper. Ironworkers 512 in Minnesota uses a 6
 
 ## Where can I practise for free?
 
-Every section guide in this repo has 5 original practice items (4 in reading comprehension), and the [diagnostic](diagnostic.md) has 10 more. For full timed practice in your trade's format, the [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests) lists free practice tests by trade.
+Every section guide in this repo has 5 original practice items (4 in reading comprehension), and the [diagnostic](diagnostic.md) has 10 more. For full timed practice in your trade's format, the [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=jbqczf&utm_content=apprenticeship-aptitude-tests) lists free practice tests by trade.
 
 ---
 

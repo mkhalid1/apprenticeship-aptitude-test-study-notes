@@ -45,7 +45,7 @@ Most apprenticeship tests are taken in person, at a training center or test cent
 
 ## One last practice run
 
-If you have a day left, a final timed run for your trade is the best use of it. The free practice tests are listed on the [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests).
+If you have a day left, a final timed run for your trade is the best use of it. The free practice tests are listed on the [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=jbqczf&utm_content=apprenticeship-aptitude-tests).
 
 ---
 

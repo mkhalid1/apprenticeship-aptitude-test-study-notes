@@ -8,7 +8,7 @@ Ten original items, two for each of the five question types, to show you where t
 
 These items are original, written for these notes. They are not taken from any union, publisher or prep site.
 
-If you already know which test you will sit, you can skip this and take the free practice test for your trade from the [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests) instead. A full timed run shows your pacing too.
+If you already know which test you will sit, you can skip this and take the free practice test for your trade from the [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=jbqczf&utm_content=apprenticeship-aptitude-tests) instead. A full timed run shows your pacing too.
 
 ## Part A: Arithmetic and measurement
 

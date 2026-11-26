@@ -48,7 +48,7 @@ Programs get far more applicants than they have places. The electrical training 
 
 ## Practise the real format
 
-The question types here are the building blocks. When you know which test your program uses, practise its exact format with the free practice tests listed on the [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=apprenticeship-aptitude-tests).
+The question types here are the building blocks. When you know which test your program uses, practise its exact format with the free practice tests listed on the [PrepClubs apprenticeship tests page](https://prepclubs.com/apprenticeship-aptitude-tests?utm_source=github&utm_medium=referral&utm_campaign=jbqczf&utm_content=apprenticeship-aptitude-tests).
 
 ---
 
